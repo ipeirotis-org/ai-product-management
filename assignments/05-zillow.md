@@ -2,6 +2,8 @@
 
 [Course](../README.md) · [Risk management](../lectures/05.md)
 
+[Three-home exercise and follow-up readings](../cases/zillow.md) · [Zillow in NotebookLM](https://notebook.google.com/notebook/a12e4e7d-e715-4c7e-914d-d1fb14b14a44). For a decision based on the evidence available in October, save the retrospective readings and notebook for the second pass.
+
 Zillow Offers gave homeowners a way to sell directly to Zillow. The company would buy, prepare and resell the homes. Put yourself on the team deciding whether to keep making offers. An error in a price estimate now has consequences for inventory, cash and the time needed to resell a home.
 
 ## Prepare in two passes

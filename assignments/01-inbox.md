@@ -2,6 +2,8 @@
 
 [Course](../README.md) · [Lecture](../lectures/01.md) · [Excel lab](../labs/README.md)
 
+[Case discussion and launch video](../cases/gmail.md) · [Gmail in NotebookLM](https://notebook.google.com/notebook/c5d7a599-c16f-4b44-a0b7-419e82a48023)
+
 A user opens their inbox between meetings. Which messages should you put in front of them? Assume the mail has already passed the spam filter. Here a **positive** is an important message.
 
 Read Aberdeen, Pacovsky and Slater, [*The Learning Behind Gmail Priority Inbox*](https://static.googleusercontent.com/media/research.google.com/en//pubs/archive/36955.pdf). Focus on sections 1, 2.1, the prose in 2.2, 2.4 and 4. Treat this as a historical design. You can skip the equations.
